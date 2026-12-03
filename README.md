@@ -22,9 +22,9 @@ e projetos desenvolvidos durante meus estudos.
 
 ## 📚 Atualmente estudando
 
-- React
-- JavaScript
-- Desenvolvimento Front-end
+- Java
+- Node.js
+- Desenvolvimento FullStack
 - UI/UX Design
 
 ## 🚀 Alguns dos meus projetos
